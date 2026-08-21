@@ -11,29 +11,29 @@ RCML is a markup language for paper components, i made this because i found them
 `Brackets can be used like this: [[ ]]`<br>
 
 ## Tags
-- `color` 
+- `color`
   - Description: Set text color for the following text
   - Value: RGB color, e.g. 123,255,255 or 123, 233, 144
 - `italic`
   - Description: Set italic flag for the following text
-  - Value: true|false 
+  - Value: true|false
 - `underlined`
   - Description: Set underlined flag for the following text
-  - Value: true|false 
+  - Value: true|false
 - `bold`
   - Description: Set bold flag for the following text
-  - Value: true|false 
+  - Value: true|false
 - `strikethrough`
   - Description: Set strikethrough flag for the following text
-  - Value: true|false 
+  - Value: true|false
 - `reset`
-  - Description: Reset style 
+  - Description: Reset style
   - Value: (No value)
 
 ## Errors
 - `RCML01` - Unknown tag name
 - `RCML02` - Invalid tag value
-- `RCML03` - Unmatched tag value 
+- `RCML03` - Unmatched tag value
 - `RCML04` - Invalid integer
 - `RCML05` - Value found in a non-valued tag
 
@@ -52,7 +52,7 @@ In your pom.xml in `<dependencies>`:
 <dependency>
     <groupId>com.github.aceinetx</groupId>
     <artifactId>rcml</artifactId>
-    <version>1.4.2</version>
+    <version>1.4.4</version>
     <scope>provided</scope>
 </dependency>
 ```
