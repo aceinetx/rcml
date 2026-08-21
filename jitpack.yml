@@ -1,9 +1,10 @@
 jdk:
   - openjdk25
 before_install:
+  - sdk update
   - sdk install java 25-open
-  - sdk update
   - sdk use java 25-open
-  - sdk update
-  - sdk install maven
-  - mvn -v
+  - sdk install maven 3.9.11
+  - sdk use maven 3.9.11
+  - java -version
+  - mvn -version
