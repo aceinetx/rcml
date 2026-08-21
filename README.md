@@ -52,7 +52,7 @@ In your pom.xml in `<dependencies>`:
 <dependency>
     <groupId>com.github.aceinetx</groupId>
     <artifactId>rcml</artifactId>
-    <version>1.4.1</version>
+    <version>1.4.2</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -70,4 +70,4 @@ Bukkit.getConsoleSender().sendMessage(
 
 ___
 
-rvnfml (a.k.a aceinetx) 2021-2025
+rvnfml (a.k.a aceinetx) 2021-2026
