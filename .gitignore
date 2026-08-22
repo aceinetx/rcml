@@ -2,3 +2,8 @@ target/
 .vscode/
 .idea/
 bin/
+.classpath
+.factorypath
+.project
+.settings
+dependency-reduced-pom.xml
